@@ -1,252 +1,284 @@
 {
- "currency": "SAR",
- "note": "الأسعار الحالية للقائمة بالريال السعودي",
- "items": [
-  {
-   "id": "dotd-cold",
-   "name": "قهوة اليوم",
-   "cat": "featured",
-   "price": 7,
-   "variant": "بارد",
-   "featured": true,
-   "opts": [
-    "dotdSize",
-    "sugar",
-    "ice"
-   ],
-   "drink": true
-  },
-  {
-   "id": "v60-cold",
-   "name": "V60",
-   "cat": "featured",
-   "price": 15,
-   "variant": "بارد",
-   "featured": true,
-   "opts": [
-    "sugar",
-    "ice"
-   ],
-   "drink": true
-  },
-  {
-   "id": "hibiscus",
-   "name": "كركديه",
-   "cat": "featured",
-   "price": 7,
-   "featured": true,
-   "opts": [
-    "size",
-    "sugar"
-   ],
-   "drink": true
-  },
-  {
-   "id": "espresso-freddo",
-   "name": "إسبريسو فريدو",
-   "cat": "cold",
-   "price": 12,
-   "opts": [
-    "sugar",
-    "extras",
-    "ice"
-   ],
-   "drink": true
-  },
-  {
-   "id": "espresso",
-   "name": "إسبريسو",
-   "cat": "hot",
-   "price": 12,
-   "opts": [
-    "sugar",
-    "extras"
-   ],
-   "drink": true
-  },
-  {
-   "id": "choc-h",
-   "name": "هوت شوكلت",
-   "cat": "hot",
-   "price": 11,
-   "opts": [
-    "size",
-    "milk",
-    "sugar",
-    "extras"
-   ],
-   "drink": true
-  },
-  {
-   "id": "tiramisu",
-   "name": "تيراميسو تايقر",
-   "cat": "sweet",
-   "price": 19,
-   "drink": false
+  "currency": "SAR",
+  "note": "الأسعار الحالية للقائمة بالريال السعودي",
+  "items": [
+    {
+      "id": "dotd-cold",
+      "name": "قهوة اليوم",
+      "cat": "featured",
+      "price": 7,
+      "variant": "بارد",
+      "featured": true,
+      "opts": [
+        "dotdSize",
+        "sugar",
+        "ice"
+      ],
+      "drink": true
+    },
+    {
+      "id": "v60-cold",
+      "name": "V60",
+      "cat": "featured",
+      "price": 15,
+      "variant": "بارد",
+      "featured": true,
+      "opts": [
+        "sugar",
+        "ice"
+      ],
+      "drink": true
+    },
+    {
+      "id": "hibiscus",
+      "name": "كركديه",
+      "cat": "featured",
+      "price": 7,
+      "featured": true,
+      "opts": [
+        "size",
+        "sugar"
+      ],
+      "drink": true
+    },
+    {
+      "id": "espresso-freddo",
+      "name": "إسبريسو فريدو",
+      "cat": "cold",
+      "price": 12,
+      "opts": [
+        "sugar",
+        "extras",
+        "ice"
+      ],
+      "drink": true
+    },
+    {
+      "id": "espresso",
+      "name": "إسبريسو",
+      "cat": "hot",
+      "price": 12,
+      "opts": [
+        "sugar",
+        "extras"
+      ],
+      "drink": true
+    },
+    {
+      "id": "choc-h",
+      "name": "هوت شوكلت",
+      "cat": "hot",
+      "price": 11,
+      "opts": [
+        "size",
+        "milk",
+        "sugar",
+        "extras"
+      ],
+      "drink": true
+    },
+    {
+      "id": "tiramisu",
+      "name": "تيراميسو تايقر",
+      "cat": "sweet",
+      "price": 19,
+      "drink": false
+    },
+    {
+      "id": "cortado",
+      "name": "كورتادو",
+      "en": "Cortado",
+      "cat": "hot",
+      "price": 14,
+      "drink": true
+    },
+    {
+      "id": "flat-white",
+      "name": "فلات وايت",
+      "en": "Flat White",
+      "cat": "hot",
+      "price": 14,
+      "drink": true
+    },
+    {
+      "id": "jawza",
+      "name": "الجوزاء",
+      "en": "Al Jawza",
+      "cat": "sweet",
+      "price": 18,
+      "drink": false
+    },
+    {
+      "id": "mango",
+      "name": "المانجو",
+      "en": "Mango Dessert",
+      "cat": "sweet",
+      "price": 20,
+      "drink": false
+    }
+  ],
+  "optionGroups": {
+    "size": {
+      "label": "الحجم",
+      "type": "one",
+      "default": "s",
+      "choices": [
+        {
+          "id": "s",
+          "label": "صغير",
+          "price": 0
+        },
+        {
+          "id": "m",
+          "label": "وسط",
+          "price": 3
+        },
+        {
+          "id": "l",
+          "label": "كبير",
+          "price": 5
+        }
+      ]
+    },
+    "milk": {
+      "label": "الحليب",
+      "type": "one",
+      "default": "full",
+      "choices": [
+        {
+          "id": "full",
+          "label": "حليب كامل",
+          "price": 0
+        },
+        {
+          "id": "skim",
+          "label": "قليل الدسم",
+          "price": 0
+        },
+        {
+          "id": "lactose",
+          "label": "خالي اللاكتوز",
+          "price": 2
+        },
+        {
+          "id": "oat",
+          "label": "شوفان",
+          "price": 3
+        },
+        {
+          "id": "almond",
+          "label": "لوز",
+          "price": 3
+        }
+      ]
+    },
+    "sugar": {
+      "label": "السكر",
+      "type": "one",
+      "default": "normal",
+      "choices": [
+        {
+          "id": "none",
+          "label": "بدون سكر",
+          "price": 0
+        },
+        {
+          "id": "light",
+          "label": "خفيف",
+          "price": 0
+        },
+        {
+          "id": "normal",
+          "label": "عادي",
+          "price": 0
+        },
+        {
+          "id": "extra",
+          "label": "زيادة",
+          "price": 0
+        }
+      ]
+    },
+    "ice": {
+      "label": "الثلج",
+      "type": "one",
+      "default": "normal",
+      "choices": [
+        {
+          "id": "normal",
+          "label": "عادي",
+          "price": 0
+        },
+        {
+          "id": "light",
+          "label": "خفيف",
+          "price": 0
+        },
+        {
+          "id": "extra",
+          "label": "زيادة",
+          "price": 0
+        }
+      ]
+    },
+    "extras": {
+      "label": "إضافات",
+      "type": "many",
+      "choices": [
+        {
+          "id": "shot",
+          "label": "شوت إسبريسو",
+          "price": 4
+        },
+        {
+          "id": "vanilla",
+          "label": "سيرب فانيلا",
+          "price": 3
+        },
+        {
+          "id": "caramel",
+          "label": "سيرب كراميل",
+          "price": 3
+        },
+        {
+          "id": "hazelnut",
+          "label": "سيرب بندق",
+          "price": 3
+        }
+      ]
+    },
+    "flavor": {
+      "label": "إضافات",
+      "type": "many",
+      "choices": [
+        {
+          "id": "mint",
+          "label": "نعناع",
+          "price": 0
+        },
+        {
+          "id": "lemon",
+          "label": "ليمون",
+          "price": 0
+        }
+      ]
+    },
+    "dotdSize": {
+      "label": "الحجم",
+      "type": "one",
+      "default": "s",
+      "choices": [
+        {
+          "id": "s",
+          "label": "صغير",
+          "price": 0
+        },
+        {
+          "id": "l",
+          "label": "كبير",
+          "price": 3
+        }
+      ]
+    }
   }
- ],
- "optionGroups": {
-  "size": {
-   "label": "الحجم",
-   "type": "one",
-   "default": "s",
-   "choices": [
-    {
-     "id": "s",
-     "label": "صغير",
-     "price": 0
-    },
-    {
-     "id": "m",
-     "label": "وسط",
-     "price": 3
-    },
-    {
-     "id": "l",
-     "label": "كبير",
-     "price": 5
-    }
-   ]
-  },
-  "milk": {
-   "label": "الحليب",
-   "type": "one",
-   "default": "full",
-   "choices": [
-    {
-     "id": "full",
-     "label": "حليب كامل",
-     "price": 0
-    },
-    {
-     "id": "skim",
-     "label": "قليل الدسم",
-     "price": 0
-    },
-    {
-     "id": "lactose",
-     "label": "خالي اللاكتوز",
-     "price": 2
-    },
-    {
-     "id": "oat",
-     "label": "شوفان",
-     "price": 3
-    },
-    {
-     "id": "almond",
-     "label": "لوز",
-     "price": 3
-    }
-   ]
-  },
-  "sugar": {
-   "label": "السكر",
-   "type": "one",
-   "default": "normal",
-   "choices": [
-    {
-     "id": "none",
-     "label": "بدون سكر",
-     "price": 0
-    },
-    {
-     "id": "light",
-     "label": "خفيف",
-     "price": 0
-    },
-    {
-     "id": "normal",
-     "label": "عادي",
-     "price": 0
-    },
-    {
-     "id": "extra",
-     "label": "زيادة",
-     "price": 0
-    }
-   ]
-  },
-  "ice": {
-   "label": "الثلج",
-   "type": "one",
-   "default": "normal",
-   "choices": [
-    {
-     "id": "normal",
-     "label": "عادي",
-     "price": 0
-    },
-    {
-     "id": "light",
-     "label": "خفيف",
-     "price": 0
-    },
-    {
-     "id": "extra",
-     "label": "زيادة",
-     "price": 0
-    }
-   ]
-  },
-  "extras": {
-   "label": "إضافات",
-   "type": "many",
-   "choices": [
-    {
-     "id": "shot",
-     "label": "شوت إسبريسو",
-     "price": 4
-    },
-    {
-     "id": "vanilla",
-     "label": "سيرب فانيلا",
-     "price": 3
-    },
-    {
-     "id": "caramel",
-     "label": "سيرب كراميل",
-     "price": 3
-    },
-    {
-     "id": "hazelnut",
-     "label": "سيرب بندق",
-     "price": 3
-    }
-   ]
-  },
-  "flavor": {
-   "label": "إضافات",
-   "type": "many",
-   "choices": [
-    {
-     "id": "mint",
-     "label": "نعناع",
-     "price": 0
-    },
-    {
-     "id": "lemon",
-     "label": "ليمون",
-     "price": 0
-    }
-   ]
-  },
-  "dotdSize": {
-   "label": "الحجم",
-   "type": "one",
-   "default": "s",
-   "choices": [
-    {
-     "id": "s",
-     "label": "صغير",
-     "price": 0
-    },
-    {
-     "id": "l",
-     "label": "كبير",
-     "price": 3
-    }
-   ]
-  }
- }
 }
