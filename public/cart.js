@@ -323,7 +323,7 @@
       ${promo ? `<p class="promo-ok">✓ ${esc(promo.label)}</p>` : ''}
       <fieldset class="pay"><legend>الدفع</legend>
         ${payOpts.map(p => {
-          const lab = p === 'online' ? ['ادفع الآن', 'Apple Pay، مدى، أو بطاقة ائتمانية'] : p === 'wallet' ? ['من رصيد محفظتك', `رصيدك ${money(ACC.balance)} ر.س${walletLow ? ' · ما يكفي هذا الطلب' : ''}`] : [t === 'dinein' ? 'ادفع عند الكاشير' : 'الدفع عند الاستلام', 'كاش أو شبكة'];
+          const lab = p === 'online' ? ['ادفع الآن', 'Apple Pay، مدى، أو بطاقة ائتمانية'] : p === 'wallet' ? ['من رصيد محفظتك', `رصيدك ${money(ACC.balance)} ر.س${walletLow ? ' · ما يكفي هذا الطلب' : ''}`] : ['الدفع عند الاستلام', 'يتم الدفع لدى الكاشير عند استلام الطلب'];
           return `<label class="pay-opt ${p === form.pay ? 'on' : ''}${p === 'wallet' && walletLow ? ' dim' : ''}"><input type="radio" name="pay" value="${p}" ${p === form.pay ? 'checked' : ''} ${p === 'wallet' && walletLow ? 'disabled' : ''}><span><b>${lab[0]}</b><small>${lab[1]}</small></span></label>`;
         }).join('')}
         ${!S.payOnline ? '<p class="soon-pay">الدفع الإلكتروني (Apple Pay ومدى) يتفعّل قريبًا.</p>' : ''}
