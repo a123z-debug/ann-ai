@@ -1,15 +1,16 @@
 {
  "currency": "SAR",
- "note": "أسعار تجريبية حتى الافتتاح",
+ "note": "الأسعار الحالية للقائمة بالريال السعودي",
  "items": [
   {
    "id": "dotd-cold",
    "name": "قهوة اليوم",
    "cat": "featured",
-   "price": 14,
+   "price": 7,
    "variant": "بارد",
    "featured": true,
    "opts": [
+    "dotdSize",
     "sugar",
     "ice"
    ],
@@ -19,10 +20,11 @@
    "id": "dotd-hot",
    "name": "قهوة اليوم",
    "cat": "featured",
-   "price": 12,
+   "price": 7,
    "variant": "حار",
    "featured": true,
    "opts": [
+    "dotdSize",
     "sugar"
    ],
    "drink": true
@@ -31,7 +33,7 @@
    "id": "v60-cold",
    "name": "V60",
    "cat": "featured",
-   "price": 20,
+   "price": 15,
    "variant": "بارد",
    "featured": true,
    "opts": [
@@ -44,7 +46,7 @@
    "id": "v60-hot",
    "name": "V60",
    "cat": "featured",
-   "price": 18,
+   "price": 15,
    "variant": "حار",
    "featured": true,
    "opts": [
@@ -68,7 +70,7 @@
    "id": "hibiscus",
    "name": "كركديه",
    "cat": "featured",
-   "price": 12,
+   "price": 7,
    "featured": true,
    "opts": [
     "size",
@@ -78,25 +80,25 @@
   },
   {
    "id": "dolce",
-   "name": "دولتشي",
+   "name": "كيكة دولتشي",
    "cat": "featured-sweet",
-   "price": 16,
+   "price": 18,
    "featured": true,
    "drink": false
   },
   {
    "id": "pecan",
-   "name": "بيكان",
+   "name": "كيكة بيكان",
    "cat": "featured-sweet",
-   "price": 16,
+   "price": 18,
    "featured": true,
    "drink": false
   },
   {
    "id": "mango",
-   "name": "مانقو",
+   "name": "حلى المانقو",
    "cat": "featured-sweet",
-   "price": 15,
+   "price": 20,
    "featured": true,
    "drink": false
   },
@@ -138,6 +140,18 @@
    "variant": "بارد",
    "opts": [
     "size",
+    "sugar",
+    "extras",
+    "ice"
+   ],
+   "drink": true
+  },
+  {
+   "id": "espresso-freddo",
+   "name": "إسبريسو فريدو",
+   "cat": "cold",
+   "price": 12,
+   "opts": [
     "sugar",
     "extras",
     "ice"
@@ -255,7 +269,7 @@
    "id": "mojito-straw",
    "name": "موهيتو فراولة",
    "cat": "cold",
-   "price": 18,
+   "price": 7,
    "opts": [
     "size",
     "sugar",
@@ -267,7 +281,7 @@
    "id": "mojito-lemon",
    "name": "موهيتو ليمون نعناع",
    "cat": "cold",
-   "price": 18,
+   "price": 7,
    "opts": [
     "size",
     "sugar",
@@ -279,7 +293,7 @@
    "id": "mojito-berry",
    "name": "موهيتو توت أسود",
    "cat": "cold",
-   "price": 18,
+   "price": 7,
    "opts": [
     "size",
     "sugar",
@@ -369,7 +383,7 @@
    "id": "espresso",
    "name": "إسبريسو",
    "cat": "hot",
-   "price": 10,
+   "price": 12,
    "opts": [
     "sugar",
     "extras"
@@ -393,7 +407,7 @@
    "id": "flatwhite",
    "name": "فلات وايت",
    "cat": "hot",
-   "price": 15,
+   "price": 14,
    "opts": [
     "milk",
     "sugar",
@@ -509,7 +523,7 @@
    "id": "dotd-s",
    "name": "قهوة اليوم صغير",
    "cat": "drip",
-   "price": 10,
+   "price": 7,
    "opts": [
     "sugar"
    ],
@@ -519,7 +533,7 @@
    "id": "dotd-l",
    "name": "قهوة اليوم كبير",
    "cat": "drip",
-   "price": 12,
+   "price": 10,
    "opts": [
     "sugar"
    ],
@@ -576,7 +590,14 @@
   },
   {
    "id": "tiramisu",
-   "name": "تراميسو",
+   "name": "تراميسو تايقر",
+   "cat": "sweet",
+   "price": 19,
+   "drink": false
+  },
+  {
+   "id": "jawza",
+   "name": "حلى الجوزاء",
    "cat": "sweet",
    "price": 18,
    "drink": false
@@ -781,6 +802,23 @@
      "id": "lemon",
      "label": "ليمون",
      "price": 0
+    }
+   ]
+  },
+  "dotdSize": {
+   "label": "الحجم",
+   "type": "one",
+   "default": "s",
+   "choices": [
+    {
+     "id": "s",
+     "label": "صغير",
+     "price": 0
+    },
+    {
+     "id": "l",
+     "label": "كبير",
+     "price": 3
     }
    ]
   }
