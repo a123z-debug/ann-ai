@@ -3,6 +3,10 @@
   "buildCommand": "npm run build",
   "rewrites": [
     {
+      "source": "/kiosk",
+      "destination": "/kiosk.html"
+    },
+    {
       "source": "/api/v1/:p*",
       "destination": "/api/gateway?p=:p*"
     },
