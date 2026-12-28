@@ -720,3 +720,19 @@ body.page{background:linear-gradient(180deg,var(--roast) 0,var(--roast) 270px,va
 .gc-msg{margin-top:2px;padding:12px 14px;border-radius:14px;background:var(--sky);color:var(--ink);font-size:16.5px;line-height:1.7;white-space:pre-line}
 .gc-code{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:12px;border-radius:14px;border:2px dashed rgba(75,31,16,.3);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:22px;font-weight:900;color:var(--roast);letter-spacing:.08em;direction:ltr}
 @media (max-width:420px){.acc-code b{font-size:26px}.wallet-top b{font-size:34px}.gc-amt{font-size:44px}}
+
+/* ANN menu: cream editorial cards, responsive ordering */
+.menu{background:linear-gradient(160deg,#f8f0e4,#e9d9c5);color:#4a241c}
+.menu .sec-head h2,.menu .menu-sub,.menu .menu-ask p{color:#4a241c;text-shadow:none}
+.menu .sec-head p{color:#72564a}
+.menu .shelf,.menu .price-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border:0;columns:auto}
+.menu .shelf li,.menu .price-list li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;min-width:0;padding:24px 14px;border:1px solid #ddc9b4;border-radius:22px;background:#fffaf3;box-shadow:0 10px 24px #4a241c0d;transition:transform .2s,box-shadow .2s}
+.menu .shelf li:hover,.menu .price-list li:hover{transform:translateY(-3px);box-shadow:0 14px 30px #4a241c18}
+.menu .art{filter:drop-shadow(0 8px 10px #4a241c22);background:#bfa38b;border-radius:18px;padding:10px}
+.menu .price,.menu .price-list .p{color:#72564a}
+.menu .price b,.menu .price-list .p b{color:#4a241c}
+.menu .price-list i{display:none}
+.menu .price-list .add-slot,.menu .shelf .add-slot{margin:8px 0 0;width:100%;display:flex;justify-content:center}
+.menu .menu-ask .btn{background:#4a241c;color:#fffaf3}
+@media(max-width:700px){.menu .shelf,.menu .price-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.menu .shelf li,.menu .price-list li{padding:16px 8px;border-radius:16px}.menu .shelf h4,.menu .price-list .n{font-size:18px}.menu .price{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.menu .shelf li,.menu .price-list li{transition:none}.menu .shelf li:hover,.menu .price-list li:hover{transform:none}}
