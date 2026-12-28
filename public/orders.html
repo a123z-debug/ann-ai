@@ -161,10 +161,10 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
 <div id="login" class="login">
   <form class="card" id="loginForm">
     <img src="/logo-white.webp" alt="آن coffee" width="228" height="242">
-    <h1 style="font-size:26px;color:var(--roast)">لوحة الطلبات</h1>
-    <label class="f" style="text-align:start">رمز الإدارة<input type="password" id="pin" autocomplete="current-password" required></label>
+    <h1 style="font-size:26px;color:var(--roast)">لوحة الطلبات / Orders Dashboard</h1>
+    <label class="f" style="text-align:start">رمز الإدارة / Admin PIN<input type="password" id="pin" autocomplete="current-password" required></label>
     <label class="row-sw" style="border:0;justify-content:flex-start;gap:10px;font-weight:700"><input type="checkbox" id="remember" checked style="width:20px;height:20px;accent-color:var(--roast)">تذكّرني على هذا الجهاز</label>
-    <button class="save" type="submit">دخول</button>
+    <button class="save" type="submit">دخول / Login</button>
     <p class="msg" id="loginMsg"></p>
   </form>
 </div>
@@ -172,30 +172,30 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
 <div id="dash" hidden>
   <header class="d-top">
     <img src="/pass/logo@2x.png" alt="" width="122" height="88">
-    <h1>لوحة آن</h1>
+    <h1>لوحة آن / ANN Dashboard</h1>
     <label class="switch" title="استقبال الطلبات من الموقع"><input type="checkbox" id="openSw"><i></i><span id="openLbl">نستقبل الطلبات</span></label>
     <button class="icon-btn" id="pushBtn" type="button" aria-label="إشعارات الطلبات على هذا الجهاز" title="إشعارات الطلبات على هذا الجهاز" hidden><svg viewBox="0 0 24 24" fill="none"><path d="M6 16V11a6 6 0 1 1 12 0v5l1.5 2h-15L6 16Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10 20.5a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     <button class="icon-btn" id="soundBtn" type="button" aria-pressed="true" aria-label="صوت التنبيه" title="صوت التنبيه"><svg viewBox="0 0 24 24" fill="none"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
     <button class="icon-btn" id="outBtn" type="button" aria-label="خروج" title="خروج"><svg viewBox="0 0 24 24" fill="none"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M9 8l-4 4 4 4M5 12h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   </header>
   <nav class="tabs" role="tablist" aria-label="أقسام اللوحة">
-    <button role="tab" aria-selected="true" aria-controls="p-orders" id="t-orders">الطلبات</button>
-    <button role="tab" aria-selected="false" aria-controls="p-stats" id="t-stats">التقارير</button>
-    <button role="tab" aria-selected="false" aria-controls="p-cust" id="t-cust">العملاء</button>
-    <button role="tab" aria-selected="false" aria-controls="p-gifts" id="t-gifts">الهدايا</button>
-    <button role="tab" aria-selected="false" aria-controls="p-promos" id="t-promos">الكوبونات</button>
-    <button role="tab" aria-selected="false" aria-controls="p-items" id="t-items">الأصناف</button>
-    <button role="tab" aria-selected="false" aria-controls="p-tables" id="t-tables">الطاولات</button>
-    <button role="tab" aria-selected="false" aria-controls="p-settings" id="t-settings">الإعدادات</button>
+    <button role="tab" aria-selected="true" aria-controls="p-orders" id="t-orders">الطلبات / Orders</button>
+    <button role="tab" aria-selected="false" aria-controls="p-stats" id="t-stats">التقارير / Reports</button>
+    <button role="tab" aria-selected="false" aria-controls="p-cust" id="t-cust">العملاء / Customers</button>
+    <button role="tab" aria-selected="false" aria-controls="p-gifts" id="t-gifts">الهدايا / Gifts</button>
+    <button role="tab" aria-selected="false" aria-controls="p-promos" id="t-promos">الكوبونات / Coupons</button>
+    <button role="tab" aria-selected="false" aria-controls="p-items" id="t-items">الأصناف / Items</button>
+    <button role="tab" aria-selected="false" aria-controls="p-tables" id="t-tables">الطاولات / Tables</button>
+    <button role="tab" aria-selected="false" aria-controls="p-settings" id="t-settings">الإعدادات / Settings</button>
   </nav>
 
   <section class="pane" id="p-orders" role="tabpanel" aria-labelledby="t-orders">
     <div id="storageWarn"></div>
     <div class="filters" role="group" aria-label="تصفية">
-      <button class="chip" data-f="all" aria-pressed="true">الكل</button>
-      <button class="chip" data-f="dinein" aria-pressed="false">داخل المحل</button>
-      <button class="chip" data-f="pickup" aria-pressed="false">استلام</button>
-      <button class="chip" data-f="delivery" aria-pressed="false">توصيل</button>
+      <button class="chip" data-f="all" aria-pressed="true">الكل / All</button>
+      <button class="chip" data-f="dinein" aria-pressed="false">داخل المحل / Dine-in</button>
+      <button class="chip" data-f="pickup" aria-pressed="false">استلام / Pickup</button>
+      <button class="chip" data-f="delivery" aria-pressed="false">توصيل / Delivery</button>
       <select id="brFilter" aria-label="الفرع" hidden></select>
     </div>
     <div class="board" id="board"></div>
@@ -262,7 +262,7 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
         <p class="msg" id="promoMsg"></p>
       </form>
     </div>
-    <div class="card"><h2>الكوبونات</h2><div class="tbl-wrap" id="promoList"></div></div>
+    <div class="card"><h2>الكوبونات / Coupons</h2><div class="tbl-wrap" id="promoList"></div></div>
   </section>
 
   <section class="pane" id="p-items" role="tabpanel" aria-labelledby="t-items" hidden>
@@ -299,9 +299,9 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
   const store = { get(k) { try { return localStorage.getItem(k) || sessionStorage.getItem(k) || ''; } catch { return ''; } }, set(k, v, keep) { try { (keep ? localStorage : sessionStorage).setItem(k, v); } catch {} }, del(k) { try { localStorage.removeItem(k); sessionStorage.removeItem(k); } catch {} } };
   let PIN = store.get('ann-pin');
   let S = null, META = {}, MENU = [], ORDERS = [], filter = 'all', brFilter = '', seen = new Set(), firstLoad = true, sound = true, timer = null, statDays = 1, CUST = null;
-  const TYPE = { pickup: 'استلام', dinein: 'داخل المحل', delivery: 'توصيل' };
-  const WHEN = { asap: 'بأقرب وقت', '15': 'بعد ١٥ د', '30': 'بعد ٣٠ د', '45': 'بعد ٤٥ د', '60': 'بعد ساعة' };
-  const PAY = { counter: 'عند الاستلام', online: 'إلكتروني', wallet: 'محفظة', free: 'مجاني' };
+  const TYPE = { pickup: 'استلام / Pickup', dinein: 'داخل المحل / Dine-in', delivery: 'توصيل / Delivery' };
+  const WHEN = { asap: 'بأقرب وقت / ASAP', '15': 'بعد ١٥ د / In 15 min', '30': 'بعد ٣٠ د / In 30 min', '45': 'بعد ٤٥ د / In 45 min', '60': 'بعد ساعة / In 60 min' };
+  const PAY = { counter: 'عند الاستلام / Pay on Pickup', online: 'إلكتروني / Online', wallet: 'محفظة / Wallet', free: 'مجاني / Free' };
   const CAT = { featured: 'المشروبات المميزة', 'featured-sweet': 'الحلويات المميزة', cold: 'باردة', hot: 'ساخنة', drip: 'قهوة مقطّرة', sweet: 'حلويات' };
   const qp = new URLSearchParams(location.search);
 
@@ -379,26 +379,29 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
     if (m < 1) return 'الحين'; if (m < 60) return `قبل ${m} د`;
     return new Date(t).toLocaleTimeString('ar-SA-u-nu-latn', { hour: 'numeric', minute: '2-digit' });
   }
+  const staffEN = {"قهوة اليوم":"Coffee of the Day","V60":"V60","كركديه":"Hibiscus","إسبريسو فريدو":"Freddo Espresso","إسبريسو":"Espresso","هوت شوكلت":"Hot Chocolate","تيراميسو تايقر":"Tiger Tiramisu","بارد":"Iced","ساخن":"Hot","صغير":"Small","وسط":"Medium","كبير":"Large","حليب كامل":"Whole Milk","قليل الدسم":"Low-fat Milk","خالي اللاكتوز":"Lactose-free Milk","شوفان":"Oat Milk","لوز":"Almond Milk","بدون سكر":"No Sugar","خفيف":"Light","عادي":"Regular","زيادة":"Extra","شوت إسبريسو":"Extra Espresso Shot","سيرب فانيلا":"Vanilla Syrup","سيرب كراميل":"Caramel Syrup","سيرب بندق":"Hazelnut Syrup","نعناع":"Mint","ليمون":"Lemon"};
+  const bilingual = v => { const t = String(v || ''); const en = staffEN[t]; return en && en !== t ? t + ' / ' + en : t; };
+  const staffOptions = l => { const labels = {size:'Size',dotdSize:'Size',milk:'Milk',sugar:'Sugar',ice:'Ice',extras:'Extras',flavor:'Extras'}; const parts = []; for (const [key, value] of Object.entries(l.opts || {})) { const choices = {s:'Small',m:'Medium',l:'Large',full:'Whole Milk',skim:'Low-fat Milk',lactose:'Lactose-free Milk',oat:'Oat Milk',almond:'Almond Milk',none:'None',light:'Light',normal:'Regular',extra:'Extra',shot:'Espresso Shot',vanilla:'Vanilla Syrup',caramel:'Caramel Syrup',hazelnut:'Hazelnut Syrup',mint:'Mint',lemon:'Lemon'}; const values = [].concat(value).map(v => choices[v] || v); if (labels[key] && values.length) parts.push(labels[key] + ': ' + values.join(', ')); } return parts.join(' • ') || String(l.optText || '').split('،').map(v => staffEN[v.trim()] || v.trim()).join(', '); };
   function card(o, fresh) {
-    const chip = o.type === 'dinein' ? `طاولة ${o.table}` : o.type === 'pickup' ? `استلام • ${WHEN[o.when] || ''}` : 'توصيل';
+    const chip = o.type === 'dinein' ? `طاولة ${o.table} / Table ${o.table}` : o.type === 'pickup' ? `استلام / Pickup • ${WHEN[o.when] || ''}` : 'توصيل / Delivery';
     const wa = o.phone ? `https://wa.me/966${o.phone.slice(1)}` : '';
     const late = ['new', 'preparing'].includes(o.status) && o.readyBy && Date.now() > o.readyBy + 5 * 60000;
     const acts = {
-      new: `<button class="go" data-s="preparing">ابدأ التحضير</button><button class="ghost" data-s="cancelled">إلغاء</button>`,
-      preparing: `<button class="go" data-s="ready">جاهز</button><button class="ghost" data-s="new">رجوع</button>`,
-      ready: `<button data-s="done">تم التسليم</button><button class="ghost" data-s="preparing">رجوع</button>`,
-      awaiting_payment: `<button class="ghost" data-s="cancelled">إلغاء</button>`,
+      new: `<button class="go" data-s="preparing">ابدأ التحضير / Start Preparing</button><button class="ghost" data-s="cancelled">إلغاء / Cancel</button>`,
+      preparing: `<button class="go" data-s="ready">جاهز / Ready</button><button class="ghost" data-s="new">رجوع / Back</button>`,
+      ready: `<button data-s="done">تم التسليم / Handed Over</button><button class="ghost" data-s="preparing">رجوع / Back</button>`,
+      awaiting_payment: `<button class="ghost" data-s="cancelled">إلغاء / Cancel</button>`,
       done: '', cancelled: ''
     }[o.status];
     const brs = (S.branches || []).length > 1 && o.branchName ? `<span class="o-type t-br">${esc(o.branchName)}</span>` : '';
     return `<article class="tk${fresh ? ' fresh' : ''}${o.status === 'awaiting_payment' ? ' awaiting' : ''}${late ? ' late' : ''}" data-id="${o.id}">
       <div class="o-h"><b>#${o.number}</b><span class="o-type t-${o.type}">${chip}</span>${brs}<time>${ago(o.createdAt)}</time></div>
-      ${o.name || o.phone ? `<div class="o-who">${o.name ? `<span>${esc(o.name)}</span>` : ''}${o.phone ? `<a href="tel:${o.phone}" dir="ltr">${o.phone}</a>${wa ? `<a href="${wa}" target="_blank" rel="noopener">واتساب</a>` : ''}` : ''}</div>` : ''}
-      <ul class="o-items">${o.lines.map(l => `<li><b>${l.qty}×</b>${esc(l.name)}${l.variant ? ` (${esc(l.variant)})` : ''}${l.optText ? `<small class="op">${esc(l.optText)}</small>` : ''}${l.note ? `<small>${esc(l.note)}</small>` : ''}</li>`).join('')}</ul>
+      ${o.name || o.phone ? `<div class="o-who">${o.name ? `<span>${esc(o.name)}</span>` : ''}${o.phone ? `<a href="tel:${o.phone}" dir="ltr">${o.phone}</a>${wa ? `<a href="${wa}" target="_blank" rel="noopener">واتساب / WhatsApp</a>` : ''}` : ''}</div>` : ''}
+      <ul class="o-items">${o.lines.map(l => `<li><b>${l.qty}×</b>${esc(bilingual(l.name))}${l.variant ? ` (${esc(bilingual(l.variant))})` : ''}${l.optText ? `<small class="op">${esc(l.optText)}</small>` : ''}${staffOptions(l) ? `<small class="op" lang="en" dir="ltr">${esc(staffOptions(l))}</small>` : ''}${l.note ? `<small>ملاحظة / Note: ${esc(l.note)}</small>` : ''}</li>`).join('')}</ul>
       ${o.type === 'delivery' ? `<p class="o-addr">📍 ${esc(o.address)}${o.location ? ` — <a href="https://maps.google.com/?q=${o.location.lat},${o.location.lng}" target="_blank" rel="noopener">الخريطة</a>` : ''}</p>` : ''}
       ${(o.discounts || []).length ? `<p class="o-disc">${o.discounts.map(d => `${esc(d.label)}: -${money(d.amount)}`).join(' • ')}</p>` : ''}
-      ${o.notes ? `<p class="o-notes">${esc(o.notes)}</p>` : ''}
-      <div class="o-f"><p class="total">${money(o.total)} ر.س</p>${o.status === 'awaiting_payment' ? '<span class="pd n">بانتظار الدفع الإلكتروني</span>' : `<span class="pd ${o.paid ? 'y' : 'n'}">${o.paid ? 'مدفوع • ' + (PAY[o.pay] || '') : 'غير مدفوع'}</span>${!o.paid && o.pay === 'counter' && o.status !== 'cancelled' ? '<button class="chip" data-paid="1" style="min-height:32px">تم الدفع</button>' : ''}`}${o.rating ? `<span class="o-rate" title="${esc(o.rating.comment || '')}">${'★'.repeat(o.rating.stars)}</span>` : ''}</div>
+      ${o.notes ? `<p class="o-notes">ملاحظات / Notes: ${esc(o.notes)}</p>` : ''}
+      <div class="o-f"><p class="total">${money(o.total)} ر.س</p>${o.status === 'awaiting_payment' ? '<span class="pd n">بانتظار الدفع الإلكتروني / Awaiting Online Payment</span>' : `<span class="pd ${o.paid ? 'y' : 'n'}">${o.paid ? 'مدفوع / Paid • ' + (PAY[o.pay] || '') : 'غير مدفوع / Unpaid'}</span>${!o.paid && o.pay === 'counter' && o.status !== 'cancelled' ? '<button class="chip" data-paid="1" style="min-height:32px">تم الدفع / Mark Paid</button>' : ''}`}${o.rating ? `<span class="o-rate" title="${esc(o.rating.comment || '')}">${'★'.repeat(o.rating.stars)}</span>` : ''}</div>
       ${o.rating && o.rating.comment ? `<p class="o-notes" style="margin-top:8px">«${esc(o.rating.comment)}»</p>` : ''}
       ${acts ? `<div class="o-act">${acts}</div>` : ''}
     </article>`;
@@ -406,19 +409,19 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
   function renderBoard(freshIds) {
     const list = ORDERS.filter(o => (filter === 'all' || o.type === filter) && (!brFilter || o.branch === brFilter));
     const cols = [
-      ['c-new', 'جديد', list.filter(o => o.status === 'new' || o.status === 'awaiting_payment').sort((a, b) => a.createdAt - b.createdAt)],
-      ['c-prep', 'قيد التحضير', list.filter(o => o.status === 'preparing').sort((a, b) => a.createdAt - b.createdAt)],
-      ['c-ready', 'جاهز', list.filter(o => o.status === 'ready')],
-      ['c-done', 'تم التسليم', list.filter(o => o.status === 'done' || o.status === 'cancelled').slice(0, 15)]
+      ['c-new', 'جديد / New', list.filter(o => o.status === 'new' || o.status === 'awaiting_payment').sort((a, b) => a.createdAt - b.createdAt)],
+      ['c-prep', 'قيد التحضير / Preparing', list.filter(o => o.status === 'preparing').sort((a, b) => a.createdAt - b.createdAt)],
+      ['c-ready', 'جاهز / Ready', list.filter(o => o.status === 'ready')],
+      ['c-done', 'تم التسليم / Completed', list.filter(o => o.status === 'done' || o.status === 'cancelled').slice(0, 15)]
     ];
-    $('#board').innerHTML = cols.map(([c, t, arr]) => `<div class="col ${c}"><h2>${t} <span>${arr.filter(o => o.status !== 'cancelled').length}</span></h2>${arr.length ? arr.map(o => card(o, freshIds.has(o.id))).join('') : '<p class="none">ما فيه طلبات</p>'}</div>`).join('');
+    $('#board').innerHTML = cols.map(([c, t, arr]) => `<div class="col ${c}"><h2>${t} <span>${arr.filter(o => o.status !== 'cancelled').length}</span></h2>${arr.length ? arr.map(o => card(o, freshIds.has(o.id))).join('') : '<p class="none">ما فيه طلبات / No Orders</p>'}</div>`).join('');
     const n = ORDERS.filter(o => o.status === 'new').length;
     document.title = n ? `(${n}) طلبات جديدة | آن` : 'لوحة طلبات آن';
   }
   $('#board').addEventListener('click', async e => {
     const art = e.target.closest('.tk'); if (!art) return;
     const b = e.target.closest('[data-s],[data-paid]'); if (!b) return;
-    if (b.dataset.s === 'cancelled' && !confirm('تلغي الطلب؟ إذا كان مدفوع من المحفظة يرجع المبلغ لرصيد العميل.')) return;
+    if (b.dataset.s === 'cancelled' && !confirm('تلغي الطلب؟ إذا كان مدفوع من المحفظة يرجع المبلغ لرصيد العميل. / Cancel order? Wallet payments will be refunded.')) return;
     b.disabled = true;
     const body = b.dataset.paid ? { id: art.dataset.id, paid: true } : { id: art.dataset.id, status: b.dataset.s };
     try { await api('PATCH', 'orders', body); } catch {}
@@ -470,7 +473,7 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
       ${META.durable ? '' : '<p class="warn-box">التقارير تعتمد على قاعدة البيانات. اربط Upstash عشان تنحفظ الطلبات وتطلع الأرقام.</p>'}
       <div class="kpis">
         <div class="kpi"><small>المبيعات</small><b>${money(s.revenue)}</b><span> ر.س</span></div>
-        <div class="kpi"><small>الطلبات</small><b>${s.orders}</b><span>${s.cancelled ? ` • ${s.cancelled} ملغي` : ''}</span></div>
+        <div class="kpi"><small>الطلبات / Orders</small><b>${s.orders}</b><span>${s.cancelled ? ` • ${s.cancelled} ملغي` : ''}</span></div>
         <div class="kpi"><small>متوسط الطلب</small><b>${money(s.avg)}</b><span> ر.س</span></div>
         <div class="kpi"><small>التقييم</small><b>${s.rating != null ? s.rating + ' ★' : '—'}</b><span>${s.ratingCount ? ` من ${s.ratingCount}` : ''}</span></div>
         <div class="kpi"><small>عملاء بحسابات</small><b>${s.customers}</b><span>${s.returning ? ` • ${s.returning} رجعوا` : ''}</span></div>
@@ -620,7 +623,7 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
 
   // ---------- settings ----------
   function fillTop() {
-    $('#openSw').checked = !!S.open; $('#openLbl').textContent = S.open ? 'نستقبل الطلبات' : 'الطلبات متوقفة';
+    $('#openSw').checked = !!S.open; $('#openLbl').textContent = S.open ? 'نستقبل الطلبات / Accepting Orders' : 'الطلبات متوقفة / Orders Paused';
     $('#tablesN').value = S.tables || 12;
   }
   const sw = (id, on, label) => `<div class="row-sw"><span>${label}</span><label class="switch light"><input type="checkbox" id="${id}" ${on ? 'checked' : ''}><i></i></label></div>`;
@@ -631,7 +634,7 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
     const L = S.loyalty || {}, H = S.hours || {}, I = S.invoice || {};
     $('#setBox').innerHTML = `
       <div class="card"><h2>استقبال الطلبات</h2>
-        ${sw('ty-dinein', S.types.dinein, 'داخل المحل (طاولات)')}${sw('ty-pickup', S.types.pickup, 'استلام من المحل')}${sw('ty-delivery', S.types.delivery, 'توصيل')}
+        ${sw('ty-dinein', S.types.dinein, 'داخل المحل (طاولات)')}${sw('ty-pickup', S.types.pickup, 'استلام من المحل')}${sw('ty-delivery', S.types.delivery, 'توصيل / Delivery')}
         <div class="form" style="margin-top:12px"><label class="f">وقت التحضير المتوقع (دقيقة)<input type="number" id="prepIn" min="1" max="120" value="${S.prepMinutes || 10}"></label></div>
       </div>
       <div class="card"><h2>أوقات العمل</h2>
@@ -683,7 +686,7 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
     S = r.data.settings; if (msg) flash($('#setMsg'), msg, true);
     return true;
   }
-  $('#openSw').addEventListener('change', e => { $('#openLbl').textContent = e.target.checked ? 'نستقبل الطلبات' : 'الطلبات متوقفة'; saveSettings({ open: e.target.checked }); });
+  $('#openSw').addEventListener('change', e => { $('#openLbl').textContent = e.target.checked ? 'نستقبل الطلبات / Accepting Orders' : 'الطلبات متوقفة / Orders Paused'; saveSettings({ open: e.target.checked }); });
   $('#saveSettings').onclick = async () => {
     const ok = await saveSettings({
       types: { dinein: $('#ty-dinein').checked, pickup: $('#ty-pickup').checked, delivery: $('#ty-delivery').checked },
