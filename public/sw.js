@@ -1,5 +1,5 @@
 /* آن coffee service worker: offline shell, fast repeat visits, order notifications. */
-const VERSION = 'ann-2026-12-28-seven';
+const VERSION = 'ann-2026-12-28-no-delivery';
 const CORE = ['/', '/offline.html', '/styles.css?v=5', '/ann.js?v=5', '/app.js?v=5', '/cart.js?v=5', '/logo-white.webp', '/logo.webp',
   '/fonts/zain-regular.woff2', '/fonts/zain-bold.woff2', '/fonts/zain-extrabold.woff2', '/fonts/zain-black.woff2', '/icons/icon-192.png'];
 
