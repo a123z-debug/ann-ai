@@ -12,7 +12,7 @@
   if (!drawer) return;
 
   let MENU = new Map(), GROUPS = {};
-  let S = { open: true, types: { pickup: true, dinein: true, delivery: true }, deliveryFee: 0, payAtCounter: true, payOnline: false, soldOut: [], branches: [], loyalty: { enabled: true, stamps: 8, cap: 25 } };
+  let S = { open: true, types: { pickup: true, dinein: true, delivery: false }, deliveryFee: 0, payAtCounter: true, payOnline: false, soldOut: [], branches: [], loyalty: { enabled: true, stamps: 8, cap: 25 } };
   let ACC = null;
   let view = 'cart', lastFocus = null;
   let promo = null; // { code, discount, label }
@@ -268,7 +268,7 @@
       <button class="cta" type="button" data-checkout ${!S.open || hasOut ? 'disabled' : ''}>متابعة الطلب</button>`;
   }
 
-  const typesAvailable = () => (table ? ['dinein', 'pickup', 'delivery'] : ['pickup', 'delivery', 'dinein']).filter(t => S.types[t]);
+  const typesAvailable = () => (table ? ['dinein', 'pickup'] : ['pickup', 'dinein']).filter(t => S.types[t]);
 
   function rewardValue() {
     if (!form.useReward || !ACC || !ACC.rewards) return 0;
