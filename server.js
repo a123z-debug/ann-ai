@@ -41,6 +41,7 @@ function serve(req,res){
   if(p==='/wallet') p='/wallet.html';
   if(p==='/order') p='/order.html';
   if(p==='/orders') p='/orders.html';
+  if(p==='/kiosk') p='/kiosk.html';
   if(p==='/account') p='/account.html';
   if(p==='/gift') p='/gift.html';
   const f=path.normalize(path.join(PUBLIC,p));
