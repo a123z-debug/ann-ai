@@ -395,7 +395,7 @@ video.scan{width:100%;max-width:360px;border-radius:16px;background:#000}
     }[o.status];
     const brs = (S.branches || []).length > 1 && o.branchName ? `<span class="o-type t-br">${esc(o.branchName)}</span>` : '';
     return `<article class="tk${fresh ? ' fresh' : ''}${o.status === 'awaiting_payment' ? ' awaiting' : ''}${late ? ' late' : ''}" data-id="${o.id}">
-      <div class="o-h"><b>#${o.number}</b><span class="o-type t-${o.type}">${chip}</span>${brs}<time>${ago(o.createdAt)}</time></div>
+      <div class="o-h"><b>#${o.number}</b><span class="o-type t-${o.type}">${chip}</span>${o.source === 'kiosk' ? '<span class="o-type t-br">آيباد / Kiosk</span>' : ''}${brs}<time>${ago(o.createdAt)}</time></div>
       ${o.name || o.phone ? `<div class="o-who">${o.name ? `<span>${esc(o.name)}</span>` : ''}${o.phone ? `<a href="tel:${o.phone}" dir="ltr">${o.phone}</a>${wa ? `<a href="${wa}" target="_blank" rel="noopener">واتساب / WhatsApp</a>` : ''}` : ''}</div>` : ''}
       <ul class="o-items">${o.lines.map(l => `<li><b>${l.qty}×</b>${esc(bilingual(l.name))}${l.variant ? ` (${esc(bilingual(l.variant))})` : ''}${l.optText ? `<small class="op">${esc(l.optText)}</small>` : ''}${staffOptions(l) ? `<small class="op" lang="en" dir="ltr">${esc(staffOptions(l))}</small>` : ''}${l.note ? `<small>ملاحظة / Note: ${esc(l.note)}</small>` : ''}</li>`).join('')}</ul>
       ${o.type === 'delivery' ? `<p class="o-addr">📍 ${esc(o.address)}${o.location ? ` — <a href="https://maps.google.com/?q=${o.location.lat},${o.location.lng}" target="_blank" rel="noopener">الخريطة</a>` : ''}</p>` : ''}
